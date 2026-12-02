@@ -105,14 +105,14 @@
     .intro-brand-logos img{width:clamp(64px,10vw,112px);height:clamp(64px,10vw,112px);object-fit:contain;background:#fff;border-radius:50%;padding:5px;box-shadow:0 10px 35px #0008}
     @keyframes universityStage{0%,63%{opacity:0}70%,94%{opacity:1}100%{opacity:0}}
     @keyframes universityPhoto{0%,65%{transform:scale(1.12);opacity:0}72%{transform:scale(1);opacity:1}94%{transform:scale(1.04);opacity:1}100%{opacity:0}}
-    .intro-welcome-stage{position:absolute;inset:0;z-index:4;display:grid;place-items:center;padding:clamp(18px,4vw,48px);opacity:0;pointer-events:none;animation:welcomeReveal 18s ease forwards}
-    .intro-welcome-card{width:min(100%,1040px);padding:clamp(22px,4vw,48px);border:1px solid #d5b36a88;border-radius:26px;background:linear-gradient(145deg,#071426ed,#102a49ed);box-shadow:0 24px 80px #0009;text-align:center;backdrop-filter:blur(8px)}
-    .intro-welcome-kicker{color:#e3c57f;font-size:clamp(10px,1.5vw,14px);letter-spacing:2px;font-weight:800;margin-bottom:18px}
-    .intro-welcome-card h2{color:#fff;font-size:clamp(17px,2.8vw,29px);line-height:1.65;margin:0 0 20px;font-weight:700;direction:ltr}
-    .intro-welcome-card p{color:#e8edf5;font-size:clamp(14px,2.1vw,21px);line-height:2;margin:0;direction:rtl}
-    .intro-welcome-award{display:inline-block;margin-top:20px;padding:8px 18px;border:1px solid #d5b36a88;border-radius:999px;color:#f0d99e;font-size:12px;font-weight:800;letter-spacing:2px}
-    @keyframes welcomeReveal{0%,61%{opacity:0;transform:translateY(18px)}68%,94%{opacity:1;transform:translateY(0)}100%{opacity:0}}
-    @media(max-width:640px){.intro-welcome-card{padding:20px 17px;max-height:78vh;overflow:auto}.intro-welcome-card h2{font-size:16px;line-height:1.55}.intro-welcome-card p{font-size:13px;line-height:1.8}}
+    .intro-welcome-stage{position:absolute;inset:0;z-index:4;display:grid;place-items:center;padding:clamp(16px,4vw,46px);opacity:0;pointer-events:none;animation:welcomeFinalStage 16s ease forwards}
+    .intro-welcome-card{width:min(100%,1040px);max-height:82vh;overflow:auto;padding:clamp(20px,4vw,44px);border:1px solid #d5b36a88;border-radius:24px;background:linear-gradient(145deg,#071426f2,#102a49f2);box-shadow:0 24px 80px #0009;text-align:center}
+    .intro-welcome-kicker{color:#e3c57f;font-size:clamp(10px,1.5vw,14px);letter-spacing:2px;font-weight:800;margin-bottom:16px}
+    .intro-welcome-card h2{color:#fff;font-size:clamp(16px,2.5vw,27px);line-height:1.6;margin:0 0 16px;direction:ltr}
+    .intro-welcome-card p{color:#e8edf5;font-size:clamp(13px,2vw,19px);line-height:1.9;margin:0;direction:rtl}
+    .intro-welcome-award{display:inline-block;margin-top:16px;padding:7px 16px;border:1px solid #d5b36a88;border-radius:999px;color:#f0d99e;font-size:11px;font-weight:800;letter-spacing:2px}
+    @keyframes welcomeFinalStage{0%,68%{opacity:0;transform:translateY(16px)}75%,95%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+    @media(max-width:620px){.intro-welcome-card{padding:18px 15px}.intro-welcome-card h2{font-size:15px;line-height:1.5}.intro-welcome-card p{font-size:12px;line-height:1.75}}
     .intro-caption{position:absolute;bottom:7vh;z-index:3;color:#ffffffa8;font-size:12px;letter-spacing:2px}
     #skipIntro{position:absolute;z-index:10;bottom:22px;left:22px;background:#ffffff18;color:#fff;border:1px solid #ffffff55;border-radius:999px;padding:9px 18px;backdrop-filter:blur(8px)}
     .portal-home{max-width:1120px;margin:26px auto 0;padding:0 16px}
@@ -355,13 +355,13 @@ main{max-width:1120px;margin:12px auto 34px;padding:0 14px}
   <div class="intro-stage intro-university-stage">
     <div class="intro-brand-logos"><img src="university-logo.png" alt="شعار جامعة الإسماعيلية الجديدة الأهلية"><img src="family-logo.png" alt="شعار أسرة طلاب من أجل مصر"></div>
     <img class="intro-university-photo" src="family-group-photo.jpg" alt="طلاب جامعة الإسماعيلية الجديدة الأهلية في صورة جماعية">
-    <div class="intro-university-copy"><h2>New Ismailia National University</h2><p>Students for Egypt</p></div>
+    <div class="intro-university-copy"><h2>جامعة الإسماعيلية الجديدة الأهلية</h2><p>أسرة طلاب من أجل مصر</p></div>
   </div>
   <section class="intro-welcome-stage" aria-label="Welcome message">
     <div class="intro-welcome-card">
       <div class="intro-welcome-kicker">STUDENTS FOR EGYPT · NEW ISMAILIA NATIONAL UNIVERSITY</div>
       <h2>Welcome to the official digital platform of Students for Egypt at New Ismailia National University, a leading student organization across Egyptian universities.</h2>
-      <p dir="rtl" lang="ar">مرحبًا بكم في المنصة الرقمية الرسمية لأسرة طلاب «من أجل مصر» بجامعة الإسماعيلية الجديدة الأهلية، أحد الكيانات الطلابية الرائدة على مستوى الجامعات المصرية. نفخر بحصول جامعتنا على تقدير الفئة الذهبية في مسابقة أفضل جامعة للأنشطة الطلابية لعام 2026 على مستوى الجامعات الأهلية.</p>
+      <p lang="ar" dir="rtl">مرحبًا بكم في المنصة الرقمية الرسمية لأسرة طلاب «من أجل مصر» بجامعة الإسماعيلية الجديدة الأهلية، أحد الكيانات الطلابية الرائدة على مستوى الجامعات المصرية. نفخر بحصول جامعتنا على تقدير الفئة الذهبية في مسابقة أفضل جامعة للأنشطة الطلابية لعام 2026 على مستوى الجامعات الأهلية.</p>
       <div class="intro-welcome-award">GOLD CATEGORY · 2026</div>
     </div>
   </section>
@@ -537,9 +537,9 @@ main{max-width:1120px;margin:12px auto 34px;padding:0 14px}
   const skip = document.getElementById('skipIntro');
   const finish = () => { if (!intro || intro.classList.contains('done')) return; intro.classList.add('done'); document.body.classList.remove('intro-lock'); };
   if (skip) skip.addEventListener('click', finish);
-  window.setTimeout(finish, 18000);
-  if (sessionStorage.getItem('portalIntroSeen') === '1') finish();
-  if (intro) intro.addEventListener('transitionend', () => { if (intro.classList.contains('done')) { sessionStorage.setItem('portalIntroSeen','1'); } });
+  window.setTimeout(finish, 16000);
+  if (localStorage.getItem('portalIntroSeen') === '1') finish();
+  if (intro) intro.addEventListener('transitionend', () => { if (intro.classList.contains('done')) { localStorage.setItem('portalIntroSeen','1'); } });
 })();
 </script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -621,59 +621,55 @@ main{max-width:1120px;margin:12px auto 34px;padding:0 14px}
   refreshPublicStats();
   window.setInterval(() => { if (!document.hidden) refreshPublicStats(); }, 30000);
 
-  // Supplied Judas 80s Version background track + bilingual welcome message.
-  // Browsers may block audible autoplay; retry silently on the first user interaction.
+  // Homepage-only welcome and background music. Never rerun on login/logout.
   const siteMusic = $("siteMusic");
-  let welcomeStarted = false;
-  let welcomePending = false;
   if (siteMusic) {
     siteMusic.volume = 0.16;
     siteMusic.loop = true;
     siteMusic.preload = "auto";
+    siteMusic.load();
   }
-  let musicRequested = false;
   function startSiteMusic() {
-    if (!siteMusic || musicRequested) return;
-    musicRequested = true;
+    if (!siteMusic) return;
     siteMusic.volume = 0.16;
-    const attempt = siteMusic.play();
-    if (attempt && typeof attempt.catch === "function") {
-      attempt.catch(() => { musicRequested = false; });
+    const playAttempt = siteMusic.play();
+    if (playAttempt && typeof playAttempt.catch === "function") {
+      playAttempt.catch(() => {});
     }
   }
-  function playWelcomeVoice() {
-    if (welcomeStarted || !("speechSynthesis" in window)) return false;
-    try {
-      window.speechSynthesis.cancel();
-      const utterance = new SpeechSynthesisUtterance(
-        "Welcome to the Students for Egypt portal at New Ismailia National University. We are glad to have you here."
-      );
-      utterance.lang = "en-US"; utterance.rate = 0.92; utterance.pitch = 1;
-      const voices = window.speechSynthesis.getVoices();
-      const englishVoice = voices.find(v => /^en(-|_)/i.test(v.lang) && /female|samantha|zira|google us english/i.test(v.name)) || voices.find(v => /^en(-|_)/i.test(v.lang));
-      if (englishVoice) utterance.voice = englishVoice;
-      utterance.onstart = () => { welcomeStarted = true; welcomePending = false; };
-      utterance.onend = () => { welcomeStarted = true; welcomePending = false; };
-      utterance.onerror = () => { welcomePending = false; };
-      welcomePending = true;
-      window.speechSynthesis.speak(utterance);
-      return true;
-    } catch (e) { welcomePending = false; return false; }
-  }
-  if ($("publicHomeSections") && !sessionStorage.getItem("portalWelcomePlayed")) {
-    window.setTimeout(() => { startSiteMusic(); playWelcomeVoice(); }, 250);
-    const unlockSound = () => {
-      startSiteMusic();
-      if (!welcomeStarted && !welcomePending) playWelcomeVoice();
-      window.removeEventListener("pointerdown", unlockSound);
-      window.removeEventListener("keydown", unlockSound);
-    };
-    window.addEventListener("pointerdown", unlockSound, { once: true });
-    window.addEventListener("keydown", unlockSound, { once: true });
-  } else {
+  const welcomeKey = "studentsEgyptWelcomeShownV1";
+  const isFirstWelcome = !localStorage.getItem(welcomeKey);
+  const publicHome = $("publicHomeSections");
+  if (publicHome) {
     startSiteMusic();
-  }
+    const unlockMusic = () => {
+      startSiteMusic();
+      window.removeEventListener("pointerdown", unlockMusic);
+      window.removeEventListener("keydown", unlockMusic);
+      window.removeEventListener("touchstart", unlockMusic);
+    };
+    window.addEventListener("pointerdown", unlockMusic, { once: true, passive: true });
+    window.addEventListener("keydown", unlockMusic, { once: true });
+    window.addEventListener("touchstart", unlockMusic, { once: true, passive: true });
 
+    if (isFirstWelcome) {
+      localStorage.setItem(welcomeKey, "1");
+      if ("speechSynthesis" in window) {
+        const speakWelcome = () => {
+          const utterance = new SpeechSynthesisUtterance(
+            "Welcome to the official digital platform of Students for Egypt at New Ismailia National University, a leading student organization across Egyptian universities. Proudly celebrating our university's Gold Category recognition in the 2026 Best University for Student Activities Competition among National Universities."
+          );
+          utterance.lang = "en-US";
+          utterance.rate = 0.9;
+          utterance.pitch = 1;
+          const voice = window.speechSynthesis.getVoices().find(v => /^en(-|_)/i.test(v.lang));
+          if (voice) utterance.voice = voice;
+          window.speechSynthesis.speak(utterance);
+        };
+        window.setTimeout(speakWelcome, 900);
+      }
+    }
+  }
 
   const tab = signup => {
     $("loginForm").classList.toggle("hidden", signup);
