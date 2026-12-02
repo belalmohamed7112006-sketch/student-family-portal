@@ -51,7 +51,6 @@
     .pill{font-size:12px;background:#eee;padding:4px 9px;border-radius:20px;white-space:nowrap}
     .pill.approved{background:#e8f5ed;color:#176b43}.pill.rejected{background:#fff0f0;color:#a52d2d}.pill.pending{background:#fff6e5;color:#8a641c}
     .profile-head{display:flex;align-items:center;gap:14px}
-    .profile-identity{min-width:0;flex:1 1 220px;overflow-wrap:anywhere;word-break:break-word}.profile-identity h2,.profile-identity .muted,.detail-cell b{overflow-wrap:anywhere;word-break:break-word;max-width:100%}#detailEmail{direction:ltr;unicode-bidi:plaintext;text-align:right;display:block;overflow-wrap:anywhere;word-break:break-word}
     .avatar{width:58px;height:58px;flex:0 0 58px;border-radius:50%;background:#111;color:#d4b46e;display:grid;place-items:center;font-size:24px}
     .actions{display:flex;gap:8px;flex-wrap:wrap}
     .actions button{padding:7px 11px;font-size:13px}
@@ -61,19 +60,6 @@
     footer{text-align:center;color:#888;font-size:12px;padding:20px}
     .link-button{background:transparent;color:#555;padding:4px 0;text-decoration:underline}
     @media(max-width:620px){.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.card{padding:17px}.top{padding:28px 18px 42px}.row{align-items:flex-start}.profile-head{flex-wrap:wrap}}
-
-
-    .accounts-section{margin:26px 0;padding-top:20px;border-top:1px solid #e8e8e8}
-    .accounts-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:10px 0}
-    .accounts-toolbar input{max-width:320px}
-    .accounts-table-wrap{width:100%;overflow-x:auto;border:1px solid #e9e9e9;border-radius:14px;background:#fff}
-    .accounts-table{width:100%;min-width:720px;border-collapse:collapse;text-align:right;font-size:13px}
-    .accounts-table th,.accounts-table td{padding:12px 13px;border-bottom:1px solid #eee;white-space:nowrap}
-    .accounts-table th{background:#f7f5f0;color:#66532d;font-weight:800}
-    .accounts-table tr:last-child td{border-bottom:0}
-    .account-status{display:inline-block;border-radius:20px;padding:4px 9px;font-size:11px;background:#f1f1f1}
-    .account-status.approved{background:#e8f5ed;color:#176b43}.account-status.pending{background:#fff6e5;color:#8a641c}.account-status.rejected{background:#fff0f0;color:#a52d2d}
-    @media(max-width:680px){.accounts-toolbar{align-items:stretch;flex-direction:column}.accounts-toolbar input{max-width:none}}
 
     /* Cinematic intro + family homepage */
     body.intro-lock{overflow:hidden}
@@ -105,14 +91,6 @@
     .intro-brand-logos img{width:clamp(64px,10vw,112px);height:clamp(64px,10vw,112px);object-fit:contain;background:#fff;border-radius:50%;padding:5px;box-shadow:0 10px 35px #0008}
     @keyframes universityStage{0%,63%{opacity:0}70%,94%{opacity:1}100%{opacity:0}}
     @keyframes universityPhoto{0%,65%{transform:scale(1.12);opacity:0}72%{transform:scale(1);opacity:1}94%{transform:scale(1.04);opacity:1}100%{opacity:0}}
-    .intro-welcome-stage{position:absolute;inset:0;z-index:4;display:grid;place-items:center;padding:clamp(18px,4vw,48px);opacity:0;pointer-events:none;animation:welcomeReveal 18s ease forwards}
-    .intro-welcome-card{width:min(100%,1040px);padding:clamp(22px,4vw,48px);border:1px solid #d5b36a88;border-radius:26px;background:linear-gradient(145deg,#071426ed,#102a49ed);box-shadow:0 24px 80px #0009;text-align:center;backdrop-filter:blur(8px)}
-    .intro-welcome-kicker{color:#e3c57f;font-size:clamp(10px,1.5vw,14px);letter-spacing:2px;font-weight:800;margin-bottom:18px}
-    .intro-welcome-card h2{color:#fff;font-size:clamp(17px,2.8vw,29px);line-height:1.65;margin:0 0 20px;font-weight:700;direction:ltr}
-    .intro-welcome-card p{color:#e8edf5;font-size:clamp(14px,2.1vw,21px);line-height:2;margin:0;direction:rtl}
-    .intro-welcome-award{display:inline-block;margin-top:20px;padding:8px 18px;border:1px solid #d5b36a88;border-radius:999px;color:#f0d99e;font-size:12px;font-weight:800;letter-spacing:2px}
-    @keyframes welcomeReveal{0%,61%{opacity:0;transform:translateY(18px)}68%,94%{opacity:1;transform:translateY(0)}100%{opacity:0}}
-    @media(max-width:640px){.intro-welcome-card{padding:20px 17px;max-height:78vh;overflow:auto}.intro-welcome-card h2{font-size:16px;line-height:1.55}.intro-welcome-card p{font-size:13px;line-height:1.8}}
     .intro-caption{position:absolute;bottom:7vh;z-index:3;color:#ffffffa8;font-size:12px;letter-spacing:2px}
     #skipIntro{position:absolute;z-index:10;bottom:22px;left:22px;background:#ffffff18;color:#fff;border:1px solid #ffffff55;border-radius:999px;padding:9px 18px;backdrop-filter:blur(8px)}
     .portal-home{max-width:1120px;margin:26px auto 0;padding:0 16px}
@@ -237,114 +215,9 @@
     .top-ten-item>.top-ten-person-fallback{display:grid;flex:0 0 88px;width:88px;height:88px;place-items:center}
     .top-ten-person-info,.top-ten-person-info *{writing-mode:horizontal-tb!important;text-orientation:mixed!important;letter-spacing:normal!important}
     @media(max-width:700px){.top-ten-list{padding-inline:8px;scroll-padding-inline:8px}.top-ten-item{flex-basis:190px;width:190px;min-width:190px;max-width:190px}}
-  
-
-/* ===== Final responsive portrait-first public portal ===== */
-:root{--navy:#091426;--navy2:#10213b;--gold:#d5b36a;--gold-light:#f0d99e;--ink:#182236;--muted:#778398}
-html,body{width:100%;max-width:100%;overflow-x:hidden}
-body{font-size:14px}
-.top{padding:22px 16px 42px}
-.wrap{max-width:1120px}
-.portal-home{max-width:1120px;margin:14px auto 0;padding:0 14px}
-.portal-brandbar{padding:13px 16px;border-radius:18px}
-.family-hero{min-height:0;padding:22px;gap:16px;margin:12px 0;border-radius:20px;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}
-.family-hero-copy h2{font-size:clamp(21px,3vw,36px);line-height:1.35}
-.family-hero-copy p{font-size:12px;line-height:1.8}
-.family-photo-frame img{max-height:220px}
-main{max-width:1120px;margin:12px auto 34px;padding:0 14px}
-#authCard{margin:0 0 14px!important;padding:18px;border-radius:20px}
-#authCard .tabs{margin-bottom:12px}
-#authCard label{margin:9px 0 5px;font-size:12px}
-#authCard input,#authCard select{min-height:40px;padding:9px 11px;font-size:13px}
-#authCard button{padding:9px 13px;font-size:13px}
-.top-ten{padding:16px;margin:12px 0;border-radius:19px}
-.top-ten-head h2{font-size:19px}
-.top-ten-item{min-height:195px;padding:11px}
-.top-ten-person-photo,.top-ten-person-fallback{width:74px;height:74px;flex-basis:74px}
-.public-section{margin:18px 0;padding:20px;border:1px solid #e5e9f0;border-radius:21px;background:#fff;box-shadow:0 12px 32px #0b1c3509}
-.public-section-heading{margin-bottom:14px}
-.section-kicker{display:block;color:#a17d3e;font-size:10px;font-weight:800;letter-spacing:1.4px}
-.public-section-heading h2,.social-panel h2,.contact-panel h2{margin:4px 0 5px;color:#10213b;font-size:clamp(18px,2.5vw,25px)}
-.public-section-heading p,.social-panel>p{margin:0;color:#778398;font-size:12px;line-height:1.8}
-.committee-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-.committee-card{padding:15px;border:1px solid #e8ebf1;border-radius:16px;background:linear-gradient(145deg,#fff,#f5f7fa);min-width:0}
-.committee-mark{display:inline-flex;align-items:center;justify-content:center;min-width:42px;height:28px;padding:0 8px;border-radius:9px;background:#10213b;color:#f0d99e;font-size:10px;font-weight:900;letter-spacing:.5px}
-.committee-card h3{margin:9px 0 5px;color:#172944;font-size:14px}.committee-card h3 small{display:block;color:#a17d3e;font-size:10px;font-weight:700;direction:ltr;text-align:right}
-.committee-card p{margin:0;color:#758196;font-size:11px;line-height:1.8}
-.activity-showcase-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-.activity-showcase-card{display:flex;align-items:flex-start;gap:10px;padding:13px;border:1px solid #e8ebf1;border-radius:15px;background:#f8f9fb;min-width:0}
-.activity-showcase-icon{display:grid;place-items:center;flex:0 0 34px;height:34px;border-radius:11px;background:#10213b;color:#f0d99e;font-size:17px}
-.activity-showcase-card span{font-size:9px;color:#a17d3e;font-weight:800;letter-spacing:.6px}
-.activity-showcase-card h3{margin:2px 0 3px;color:#172944;font-size:13px}
-.activity-showcase-card p{margin:0;color:#758196;font-size:10px;line-height:1.7}
-.activities-note{margin:12px 0 0;color:#8b94a3;font-size:10px;line-height:1.7}
-.social-contact-section{display:grid;grid-template-columns:1fr 1.15fr;gap:14px;background:transparent;border:0;box-shadow:none;padding:0}
-.social-panel,.contact-panel{padding:19px;border:1px solid #e5e9f0;border-radius:19px;background:#fff;box-shadow:0 12px 32px #0b1c3509;min-width:0}
-.social-links{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
-.social-links a{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:10px 14px;border-radius:11px;background:#10213b;color:#fff;text-decoration:none;font-size:12px;font-weight:800;min-width:112px}
-.social-links a span{color:#f0d99e}
-.contact-line{display:flex;flex-direction:column;gap:2px;padding:9px 0;border-bottom:1px solid #edf0f4}
-.contact-line:last-child{border-bottom:0}.contact-line small{color:#a17d3e;font-size:9px;font-weight:800;letter-spacing:.4px;direction:ltr;text-align:right}
-.contact-line strong{color:#172944;font-size:12px;direction:ltr;text-align:right;overflow-wrap:anywhere}
-.contact-line a,.contact-line span{color:#758196;font-size:11px;text-decoration:none;direction:ltr;text-align:right}
-@media(max-width:760px){
- .top{padding:18px 12px 34px}.top h1{font-size:19px}.top .sub{font-size:10px;line-height:1.7}
- .portal-home{padding:0 10px;margin-top:9px}.portal-brandbar{padding:9px 11px;gap:8px}.portal-brand-left{gap:8px}.portal-brand-left img{width:40px;height:40px}.portal-brand-right img{width:35px;height:35px}.portal-brand-title{font-size:13px}.portal-brand-sub{font-size:9px}
- .family-hero{grid-template-columns:minmax(0,1fr);padding:13px;gap:10px;border-radius:16px}.family-hero-copy .eyebrow{font-size:10px}.family-hero-copy h2{font-size:20px;margin:5px 0}.family-hero-copy p{font-size:11px;line-height:1.65}.family-photo-frame img{max-height:155px;border-radius:12px}.family-photo-caption{font-size:9px;margin-top:4px}
- main{padding:0 10px;margin:8px auto 22px}#authCard{padding:13px!important;border-radius:16px}.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px}.tab{padding:8px 5px;font-size:11px}#authCard input,#authCard select{min-height:37px;padding:8px 9px;font-size:12px}#authCard label{font-size:11px;margin:7px 0 4px}#signupForm .grid{grid-template-columns:minmax(0,1fr);gap:1px}
- .top-ten{padding:11px;border-radius:15px}.top-ten-head{align-items:flex-start;flex-direction:column;gap:3px}.top-ten-head h2{font-size:16px}.top-ten-head span,.top-ten-hint{font-size:10px}.top-ten-item{flex-basis:145px!important;width:145px!important;min-width:145px!important;max-width:145px!important;min-height:175px;padding:9px!important}.top-ten-person-photo,.top-ten-person-fallback{width:62px;height:62px;flex-basis:62px}
- .public-section{padding:13px;margin:11px 0;border-radius:16px}.public-section-heading h2,.social-panel h2,.contact-panel h2{font-size:18px}.public-section-heading p{font-size:10px}.committee-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.committee-card{padding:10px;border-radius:12px}.committee-card h3{font-size:12px}.committee-card p{font-size:10px;line-height:1.65}
- .activity-showcase-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.activity-showcase-card{padding:9px;gap:7px;border-radius:12px}.activity-showcase-icon{flex-basis:28px;height:28px;font-size:14px}.activity-showcase-card h3{font-size:11px}.activity-showcase-card p{font-size:9px}
- .social-contact-section{grid-template-columns:minmax(0,1fr);gap:9px;padding:0}.social-panel,.contact-panel{padding:14px;border-radius:15px}.social-links a{padding:8px 11px;font-size:11px;min-width:100px}.contact-line{padding:7px 0}.contact-line strong{font-size:11px}
- #appCard{grid-template-columns:minmax(0,1fr)}#appCard>.card{padding:13px;border-radius:16px}#appCard .profile-head{padding:13px;gap:9px;flex-wrap:wrap}#appCard .avatar{width:60px;height:60px;flex-basis:60px}#appCard .profile-identity h2{font-size:17px!important}#memberPanel .stats,.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}#memberPanel .stat{padding:10px}#memberPanel .stat b{font-size:21px}#activityArea{padding:11px}#activityForm .grid{grid-template-columns:1fr}#adminPanel .accounts-table-wrap{max-width:100%;overflow-x:auto}.accounts-table{min-width:650px}
-}
-@media(max-width:380px){.top h1{font-size:17px}.family-hero-copy h2{font-size:18px}.committee-card p{font-size:9px}.activity-showcase-card{display:block}.activity-showcase-icon{margin-bottom:6px}}
-
-
-/* Homepage navigation and expandable sections */
-.home-shortcuts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
-.home-shortcut,.bottom-home-link{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:7px;width:100%;padding:18px;text-align:right;border:1px solid #dce3ed;border-radius:18px;background:linear-gradient(135deg,#fff,#f3f6fa);color:#142945;box-shadow:0 10px 28px #10213b0c;overflow:hidden}
-.home-shortcut strong,.bottom-home-link strong{font-size:16px}.home-shortcut small,.bottom-home-link small{font-size:11px;color:#718096}.home-shortcut b,.bottom-home-link b{font-size:11px;color:#9a773b;margin-top:3px}
-.shortcut-icon,.bottom-home-link>span{display:grid;place-items:center;width:36px;height:36px;border-radius:12px;background:#10213b;color:#f0d99e;font-size:18px}
-.animated-shortcut:after,.contact-link:after{content:"";position:absolute;inset:-80% auto -80% -45%;width:35%;background:linear-gradient(90deg,transparent,#ffffff9c,transparent);transform:rotate(22deg);animation:shortcutShine 4s ease-in-out infinite}
-@keyframes shortcutShine{0%,55%{left:-55%}100%{left:130%}}
-.expandable-panel{animation:panelReveal .35s ease both}.committee-choice{display:block;text-align:right;cursor:pointer;color:inherit;font-family:inherit}.committee-choice:focus-visible,.home-shortcut:focus-visible,.bottom-home-link:focus-visible{outline:3px solid #c7a45b;outline-offset:3px}
-.committee-details{margin-top:12px;padding:14px;border-radius:14px;background:#f2f5f9;color:#253b59;font-size:13px;line-height:1.9}
-.family-events-gallery{min-height:55px;border:1px dashed #cbd4e0;border-radius:14px;background:#f8fafc}
-.bottom-home-links{display:grid;grid-template-columns:1fr 1fr;gap:12px;background:transparent;border:0;box-shadow:none;padding:0}
-.bottom-home-links>.expandable-panel{grid-column:1/-1;margin:0;width:100%}
-.bottom-home-link{min-height:132px;cursor:pointer}
-@keyframes panelReveal{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
-@media(max-width:600px){.home-shortcuts{grid-template-columns:1fr;gap:8px}.home-shortcut{padding:14px}.bottom-home-links{grid-template-columns:1fr;gap:8px}.bottom-home-link{min-height:108px;padding:14px}.committee-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(prefers-reduced-motion:reduce){.animated-shortcut:after{animation:none!important}.expandable-panel{animation:none!important}}
-
-    #albumAdminSection{background:#f8fafc;border:1px solid #e4e9f0;border-radius:18px;padding:18px}#albumAdminSection input{margin-bottom:8px}#albumAdminMessage{margin-top:12px}.album-admin-row{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:12px;border:1px solid #e8edf3;border-radius:13px;background:#fff;margin:9px 0}.album-admin-row .actions{flex-wrap:wrap}.album-admin-row img{width:64px;height:54px;object-fit:cover;border-radius:9px}.album-admin-meta{flex:1;min-width:0}.album-admin-meta small{display:block;color:#777}
-
-.events-gallery-link{display:inline-flex;align-items:center;justify-content:center;margin-top:8px;padding:11px 18px;border-radius:12px;background:linear-gradient(110deg,#10213b,#1c385e);color:#fff;text-decoration:none;font-weight:800;border:1px solid #d5b36a66;box-shadow:0 8px 20px #10213b20}.events-gallery-link:hover{transform:translateY(-2px)}
-
-    /* Lightweight animated homepage background: transform-only motion */
-    body{position:relative;isolation:isolate}
-    .ambient-bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;background:linear-gradient(135deg,#07172d 0%,#102b4c 48%,#08182c 100%)}
-    body>*:not(.ambient-bg):not(#cinematicIntro){position:relative;z-index:1}
-    .ambient-bg:before,.ambient-bg:after{content:"";position:absolute;width:min(66vw,620px);height:min(66vw,620px);border-radius:50%;opacity:.34;will-change:transform;transform:translate3d(0,0,0);background:radial-gradient(circle,rgba(213,179,106,.62) 0%,rgba(213,179,106,.20) 34%,rgba(213,179,106,0) 70%);animation:ambientDrift 26s ease-in-out infinite alternate}
-    .ambient-bg:before{top:-24%;left:-18%}
-    .ambient-bg:after{right:-22%;bottom:-28%;background:radial-gradient(circle,rgba(57,139,208,.66) 0%,rgba(57,139,208,.20) 36%,rgba(57,139,208,0) 70%);animation-delay:-13s}
-    @keyframes ambientDrift{0%{transform:translate3d(0,0,0) scale(.92)}100%{transform:translate3d(5vw,4vh,0) scale(1.08)}}
-    .live-site-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:28px auto 24px;max-width:1120px;padding:22px 16px;border-top:1px solid #dce3ed}
-    .live-stat-card{position:relative;overflow:hidden;min-height:148px;padding:22px 16px;border:1px solid #dce3ed;border-radius:20px;background:linear-gradient(145deg,#fffffffa,#f3f6fbeF);box-shadow:0 16px 38px #10213b12;text-align:center}
-    .live-stat-card:after{content:"";position:absolute;width:130px;height:130px;border-radius:50%;background:radial-gradient(circle,#d5b36a22,transparent 70%);left:-48px;bottom:-65px}
-    .live-stat-icon{display:grid;place-items:center;width:38px;height:38px;margin:0 auto 9px;border-radius:12px;background:#10213b;color:#e6c77f}
-    .live-stat-icon svg{width:21px;height:21px}
-    .live-stat-value{display:block;font-family:Arial,sans-serif;font-size:clamp(27px,4vw,36px);font-weight:800;color:#10213b;line-height:1.25;font-variant-numeric:tabular-nums;direction:ltr}
-    .live-stat-label{display:block;margin-top:5px;font-family:Arial,sans-serif;font-size:13px;letter-spacing:.2px;color:#52627a;font-weight:700}
-    .live-stat-note{font-family:Arial,sans-serif;font-size:10px;color:#a17c35;margin-top:6px}
-    @media(max-width:480px){.live-site-stats{gap:9px;padding:18px 12px;margin-top:22px}.live-stat-card{min-height:135px;padding:17px 9px}.live-stat-label{font-size:11px}}
-    @media(prefers-reduced-motion:reduce){.ambient-bg,.ambient-bg:before,.ambient-bg:after{animation-duration:24s!important;animation-iteration-count:infinite!important}}
   </style>
 </head>
 <body class="intro-lock">
-<div class="ambient-bg" aria-hidden="true"></div>
-<audio id="siteMusic" preload="auto" autoplay loop playsinline src="Judas-80s-Version.mp3"></audio>
 <div id="cinematicIntro" aria-label="مقدمة سينمائية لبوابة أسرة طلاب من أجل مصر">
   <div class="space-stars"></div>
   <div class="intro-stage intro-earth-stage"><img class="intro-earth" src="earth.png" alt="كوكب الأرض من الفضاء"></div>
@@ -355,16 +228,8 @@ main{max-width:1120px;margin:12px auto 34px;padding:0 14px}
   <div class="intro-stage intro-university-stage">
     <div class="intro-brand-logos"><img src="university-logo.png" alt="شعار جامعة الإسماعيلية الجديدة الأهلية"><img src="family-logo.png" alt="شعار أسرة طلاب من أجل مصر"></div>
     <img class="intro-university-photo" src="family-group-photo.jpg" alt="طلاب جامعة الإسماعيلية الجديدة الأهلية في صورة جماعية">
-    <div class="intro-university-copy"><h2>New Ismailia National University</h2><p>Students for Egypt</p></div>
+    <div class="intro-university-copy"><h2>جامعة الإسماعيلية الجديدة الأهلية</h2><p>أسرة طلاب من أجل مصر</p></div>
   </div>
-  <section class="intro-welcome-stage" aria-label="Welcome message">
-    <div class="intro-welcome-card">
-      <div class="intro-welcome-kicker">STUDENTS FOR EGYPT · NEW ISMAILIA NATIONAL UNIVERSITY</div>
-      <h2>Welcome to the official digital platform of Students for Egypt at New Ismailia National University, a leading student organization across Egyptian universities.</h2>
-      <p dir="rtl" lang="ar">مرحبًا بكم في المنصة الرقمية الرسمية لأسرة طلاب «من أجل مصر» بجامعة الإسماعيلية الجديدة الأهلية، أحد الكيانات الطلابية الرائدة على مستوى الجامعات المصرية. نفخر بحصول جامعتنا على تقدير الفئة الذهبية في مسابقة أفضل جامعة للأنشطة الطلابية لعام 2026 على مستوى الجامعات الأهلية.</p>
-      <div class="intro-welcome-award">GOLD CATEGORY · 2026</div>
-    </div>
-  </section>
   <div class="intro-caption">STUDENTS FOR EGYPT · NEW ISMAILIA NATIONAL UNIVERSITY</div>
   <button id="skipIntro" type="button">تخطي المقدمة ←</button>
 </div>
@@ -425,49 +290,7 @@ main{max-width:1120px;margin:12px auto 34px;padding:0 14px}
     <div id="authMessage" class="notice hidden" role="status" aria-live="polite"></div>
   </section>
 
-<div id="publicHomeSections">
 <section class="top-ten"><div class="top-ten-head"><h2>🏆 أفضل 10 أعضاء</h2><span>ترتيب تلقائي حسب عدد المشاركات المعتمدة</span></div><p class="top-ten-hint">كلما زادت مشاركات العضو المعتمدة ارتفع ترتيبه · اسحب يمينًا أو يسارًا</p><div class="top-ten-list" id="topTenList" dir="ltr" aria-label="أفضل عشرة أعضاء"><div class="top-ten-empty">جارٍ تحميل ترتيب الأعضاء...</div></div></section>
-
-<nav class="home-shortcuts" aria-label="أقسام الصفحة الرئيسية">
-  <button class="home-shortcut" type="button" data-open-panel="committeesPanel"><span class="shortcut-icon">✦</span><strong>اكتشف لجان الأسرة</strong><small>تعرّف على اللجان واختَر المجال الأقرب لك</small><b>استكشف اللجان ←</b></button>
-  <button class="home-shortcut animated-shortcut" type="button" data-open-panel="activitiesPanel"><span class="shortcut-icon">▣</span><strong>الأنشطة والفعاليات</strong><small>صور وذكريات فعاليات الأسرة</small><b>شاهد الأنشطة ←</b></button>
-</nav>
-
-<section class="public-section expandable-panel hidden" id="committeesPanel" aria-labelledby="committeesTitle">
-  <div class="public-section-heading"><span class="section-kicker">OUR COMMITTEES</span><h2 id="committeesTitle">اكتشف لجان الأسرة</h2><p>اضغط على أي لجنة للتعرّف عليها.</p></div>
-  <div class="committee-grid">
-    <button class="committee-card committee-choice" type="button" data-committee="or"><span class="committee-mark">OR</span><h3>التنظيم <small>Organization</small></h3></button>
-    <button class="committee-card committee-choice" type="button" data-committee="media"><span class="committee-mark">MEDIA</span><h3>الميديا <small>Media</small></h3></button>
-    <button class="committee-card committee-choice" type="button" data-committee="pr"><span class="committee-mark">PR</span><h3>العلاقات العامة <small>Public Relations</small></h3></button>
-    <button class="committee-card committee-choice" type="button" data-committee="hr"><span class="committee-mark">HR</span><h3>الموارد البشرية <small>Human Resources</small></h3></button>
-  </div>
-  <div class="committee-details hidden" id="committeeDetails" aria-live="polite"></div>
-</section>
-
-<section class="public-section expandable-panel hidden" id="activitiesPanel" aria-labelledby="publicActivitiesTitle">
-  <div class="public-section-heading"><span class="section-kicker">ACTIVITIES &amp; EVENTS</span><h2 id="publicActivitiesTitle">الأنشطة والفعاليات</h2><p>هنا ستظهر صور الأنشطة والفعاليات التي سنضيفها لاحقًا.</p></div>
-  <div id="familyEventsGallery" class="family-events-gallery" aria-live="polite" style="padding:18px;text-align:center"><p class="muted">استعرض ألبومات صور الأنشطة والفعاليات التي تنشرها إدارة الأسرة.</p><a class="events-gallery-link" href="events.html">فتح ألبومات الأنشطة والفعاليات ←</a></div>
-</section>
-
-<section class="public-section bottom-home-links" id="homeNewsContact">
-  <button class="bottom-home-link news-link" type="button" data-open-panel="familyNewsPanel"><span>◈</span><strong>أخبار وفعاليات الأسرة</strong><small>تابع آخر أخبار وتغطيات الأسرة</small><b>اضغط للعرض ↓</b></button>
-  <div class="public-section expandable-panel hidden" id="familyNewsPanel"><div class="public-section-heading"><h2>أخبار وفعاليات الأسرة</h2><p>تابع أخبارنا وتغطياتنا عبر صفحات الأسرة الرسمية.</p></div><div class="social-links"><a href="https://www.facebook.com/share/1CqaJj7fTL/" target="_blank" rel="noopener noreferrer">Facebook <span>↗</span></a><a href="https://www.tiktok.com/@.ninu27?_r=1&amp;_t=ZS-9BmeSiczCao" target="_blank" rel="noopener noreferrer">TikTok <span>↗</span></a></div></div>
-  <button class="bottom-home-link contact-link animated-shortcut" type="button" data-open-panel="contactPanel"><span>✉</span><strong>تواصل معنا</strong><small>يسعدنا تواصلك مع أسرة طلاب من أجل مصر</small><b>اضغط للتواصل ↓</b></button>
-  <div class="public-section expandable-panel hidden" id="contactPanel"><div class="public-section-heading"><h2>تواصل معنا</h2></div><div class="contact-line"><small>Family Coordinator</small><strong>Belal Mohamed Ali El-Said</strong><a href="tel:01021093625">01021093625</a></div><div class="contact-line"><small>University Student Activities Coordinator</small><strong>Dr. Mohamed Abdelhady</strong><span>New Ismailia National University</span></div><div class="contact-line"><small>University President</small><strong>Prof. Dr. Adel Ahmed Hassan</strong></div></div>
-</section>
-<section class="live-site-stats" id="liveSiteStats" aria-label="Website statistics">
-  <div class="live-stat-card">
-    <span class="live-stat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
-    <b class="live-stat-value" id="registeredMembersValue">—</b>
-    <span class="live-stat-label">Registered Members</span><div class="live-stat-note">Updated automatically</div>
-  </div>
-  <div class="live-stat-card">
-    <span class="live-stat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></span>
-    <b class="live-stat-value" id="siteVisitsValue">—</b>
-    <span class="live-stat-label">Website Visits</span><div class="live-stat-note">Total visits</div>
-  </div>
-</section>
-</div>
 
   <section id="appCard" class="hidden">
     <div class="card">
@@ -510,24 +333,13 @@ main{max-width:1120px;margin:12px auto 34px;padding:0 14px}
 
     <div class="card hidden" id="adminPanel">
       <div class="admin-heading"><div><span class="eyebrow-dark">CONTROL CENTER</span><h3>مركز قيادة الأسرة</h3><p class="muted">طلبات الأعضاء والمشاركات الجديدة تظهر هنا للمراجعة.</p></div><span class="admin-live"><i></i> لوحة الإدارة</span></div>
-      <section class="accounts-section" aria-labelledby="accountsTitle">
-        <h4 id="accountsTitle">إدارة حسابات الأعضاء</h4>
-        <p class="muted">عرض جميع الحسابات المسجلة — هذه المرحلة للعرض فقط دون تعديل أو حذف.</p>
-        <div class="accounts-toolbar"><span id="accountsCount" class="muted">جارٍ تحميل الحسابات...</span><input id="accountsSearch" type="search" placeholder="ابحث بالاسم أو اسم المستخدم أو الكلية" aria-label="بحث في حسابات الأعضاء"></div>
-        <div id="accountsTable" class="accounts-table-wrap"><div class="muted" style="padding:16px">جارٍ تحميل الحسابات...</div></div>
-      </section>
       <h4>طلبات العضوية</h4>
       <div id="memberRequests" class="muted">جارٍ التحميل...</div>
       <h4 style="margin-top:24px">طلبات اعتماد المشاركات</h4>
       <div id="activityRequests" class="muted">جارٍ التحميل...</div>
-      <section class="accounts-section" id="albumAdminSection"><h4>إدارة ألبومات الأنشطة والفعاليات</h4><p class="muted">إنشاء ألبوم ورفع الصور وإدارة الألبومات المنشورة. هذه الأدوات للمدير المعتمد فقط.</p><form id="albumForm"><input type="hidden" id="albumEditId"><label for="albumTitle">اسم الألبوم</label><input id="albumTitle" required maxlength="120" placeholder="مثال: حفل استقبال الطلاب"><label for="albumDate">تاريخ الفعالية</label><input id="albumDate" type="date"><label for="albumDescription">وصف الألبوم</label><input id="albumDescription" maxlength="500" placeholder="نبذة قصيرة عن الفعالية"><label for="albumPhotos">صور الألبوم</label><input id="albumPhotos" type="file" accept="image/jpeg,image/png,image/webp" multiple><p class="muted">يمكن اختيار عدة صور من الهاتف. الحد الأقصى للصورة 8 ميجابايت.</p><button class="primary" id="albumSaveBtn" type="submit">حفظ الألبوم ورفع الصور</button><button type="button" id="albumCancelEdit" class="hidden">إلغاء التعديل</button></form><div id="albumAdminMessage" class="notice hidden" role="status"></div><h4 style="margin-top:22px">الألبومات الحالية</h4><div id="adminAlbumsList" class="muted">جارٍ تحميل الألبومات...</div></section>
     </div>
   </section>
-  <section id="accountDetailsModal" class="card hidden" style="max-width:1120px;margin:0 auto 24px;border:2px solid #d5b36a">
-    <div class="admin-heading"><div><span class="eyebrow-dark">MEMBER ACCOUNT</span><h3 id="accountDetailsTitle">تفاصيل الحساب</h3></div><button type="button" id="closeAccountDetails">إغلاق التفاصيل</button></div>
-    <div id="accountDetailsContent">جارٍ تحميل التفاصيل...</div>
-  </section>
-  <footer>Students for Egypt · New Ismailia National University</footer>
+  <footer>بوابة أسرة طلاب من أجل مصر · جامعة الإسماعيلية الجديدة الأهلية</footer>
   </main>
 </div>
 
@@ -537,7 +349,7 @@ main{max-width:1120px;margin:12px auto 34px;padding:0 14px}
   const skip = document.getElementById('skipIntro');
   const finish = () => { if (!intro || intro.classList.contains('done')) return; intro.classList.add('done'); document.body.classList.remove('intro-lock'); };
   if (skip) skip.addEventListener('click', finish);
-  window.setTimeout(finish, 18000);
+  window.setTimeout(finish, 12000);
   if (sessionStorage.getItem('portalIntroSeen') === '1') finish();
   if (intro) intro.addEventListener('transitionend', () => { if (intro.classList.contains('done')) { sessionStorage.setItem('portalIntroSeen','1'); } });
 })();
@@ -594,86 +406,6 @@ main{max-width:1120px;margin:12px auto 34px;padding:0 14px}
   const sb = window.supabase.createClient(window.SUPABASE_URL, window.SUPABASE_ANON_KEY, {
     auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true }
   });
-
-  // Public live counters: count one visit per browser tab session and refresh totals.
-  const numberFormat = value => Number(value || 0).toLocaleString('en-US');
-  async function refreshPublicStats() {
-    const membersEl = $("registeredMembersValue");
-    const visitsEl = $("siteVisitsValue");
-    try {
-      const [membersResult, visitsResult] = await Promise.all([
-        sb.rpc("get_registered_member_count"),
-        sb.rpc("get_site_visit_count")
-      ]);
-      if (!membersResult.error && membersEl) membersEl.textContent = numberFormat(membersResult.data);
-      if (!visitsResult.error && visitsEl) visitsEl.textContent = numberFormat(visitsResult.data);
-    } catch (err) {
-      console.warn("تعذر تحديث إحصائيات الموقع:", err);
-    }
-  }
-  if (!sessionStorage.getItem("portalVisitRecorded")) {
-    sb.rpc("record_site_visit").then(({ error }) => {
-      if (error) console.warn("تعذر تسجيل الزيارة:", error);
-      else sessionStorage.setItem("portalVisitRecorded", "1");
-      refreshPublicStats();
-    });
-  }
-  refreshPublicStats();
-  window.setInterval(() => { if (!document.hidden) refreshPublicStats(); }, 30000);
-
-  // Supplied Judas 80s Version background track + bilingual welcome message.
-  // Browsers may block audible autoplay; retry silently on the first user interaction.
-  const siteMusic = $("siteMusic");
-  let welcomeStarted = false;
-  let welcomePending = false;
-  if (siteMusic) {
-    siteMusic.volume = 0.16;
-    siteMusic.loop = true;
-    siteMusic.preload = "auto";
-  }
-  let musicRequested = false;
-  function startSiteMusic() {
-    if (!siteMusic || musicRequested) return;
-    musicRequested = true;
-    siteMusic.volume = 0.16;
-    const attempt = siteMusic.play();
-    if (attempt && typeof attempt.catch === "function") {
-      attempt.catch(() => { musicRequested = false; });
-    }
-  }
-  function playWelcomeVoice() {
-    if (welcomeStarted || !("speechSynthesis" in window)) return false;
-    try {
-      window.speechSynthesis.cancel();
-      const utterance = new SpeechSynthesisUtterance(
-        "Welcome to the Students for Egypt portal at New Ismailia National University. We are glad to have you here."
-      );
-      utterance.lang = "en-US"; utterance.rate = 0.92; utterance.pitch = 1;
-      const voices = window.speechSynthesis.getVoices();
-      const englishVoice = voices.find(v => /^en(-|_)/i.test(v.lang) && /female|samantha|zira|google us english/i.test(v.name)) || voices.find(v => /^en(-|_)/i.test(v.lang));
-      if (englishVoice) utterance.voice = englishVoice;
-      utterance.onstart = () => { welcomeStarted = true; welcomePending = false; };
-      utterance.onend = () => { welcomeStarted = true; welcomePending = false; };
-      utterance.onerror = () => { welcomePending = false; };
-      welcomePending = true;
-      window.speechSynthesis.speak(utterance);
-      return true;
-    } catch (e) { welcomePending = false; return false; }
-  }
-  if ($("publicHomeSections") && !sessionStorage.getItem("portalWelcomePlayed")) {
-    window.setTimeout(() => { startSiteMusic(); playWelcomeVoice(); }, 250);
-    const unlockSound = () => {
-      startSiteMusic();
-      if (!welcomeStarted && !welcomePending) playWelcomeVoice();
-      window.removeEventListener("pointerdown", unlockSound);
-      window.removeEventListener("keydown", unlockSound);
-    };
-    window.addEventListener("pointerdown", unlockSound, { once: true });
-    window.addEventListener("keydown", unlockSound, { once: true });
-  } else {
-    startSiteMusic();
-  }
-
 
   const tab = signup => {
     $("loginForm").classList.toggle("hidden", signup);
@@ -743,7 +475,6 @@ main{max-width:1120px;margin:12px auto 34px;padding:0 14px}
         }
       });
       if (error) throw error;
-      window.setTimeout(refreshPublicStats, 1200);
       $("signupForm").reset();
       if (data.session) {
         showMessage("تم إنشاء الحساب بنجاح. تم إرسال طلب العضوية، وهو الآن في انتظار موافقة الإدارة.", "success");
@@ -823,38 +554,33 @@ main{max-width:1120px;margin:12px auto 34px;padding:0 14px}
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
   }[c]));
 
-  let topTenLoading = false;
-  function resolveProfilePhotoUrl(value) {
-    const raw = String(value || "").trim();
-    if (!raw) return "";
-    if (/^https?:\/\//i.test(raw)) return raw;
-    const cleanPath = raw.replace(/^profile-photos\//, "").replace(/^\//, "");
-    return sb.storage.from("profile-photos").getPublicUrl(cleanPath).data?.publicUrl || "";
-  }
-
   async function loadTopTen() {
     const list = $("topTenList");
-    if (!list || topTenLoading) return;
-    topTenLoading = true;
-    if (!list.children.length) list.innerHTML = '<div class="top-ten-empty">جارٍ تحديث الترتيب...</div>';
+    if (!list) return;
+    list.innerHTML = '<div class="top-ten-empty">جارٍ تحديث الترتيب...</div>';
     try {
+      // Public-safe RPC: returns only approved members and aggregate participation counts.
       const { data: rankedMembers, error } = await sb.rpc("get_public_top_ten");
       if (error) throw error;
       if (!rankedMembers?.length) {
         list.innerHTML = '<div class="top-ten-empty">لا توجد مشاركات معتمدة حتى الآن. سيظهر أول عضو هنا بعد اعتماد مشاركته.</div>';
         return;
       }
-      const topTenCards = rankedMembers.slice(0, 10).map((member, index) => {
+      list.innerHTML = rankedMembers.slice(0, 10).map((member, index) => {
         const name = member.full_name || "طالب";
         const initial = name.trim().charAt(0) || "ط";
         const count = Number(member.participation_count || 0);
-        const photoUrl = resolveProfilePhotoUrl(member.avatar_url);
-        const photoMarkup = photoUrl
-          ? `<img class="top-ten-person-photo" src="${escapeHtml(photoUrl)}" alt="صورة ${escapeHtml(name)}" data-initial="${escapeHtml(initial)}" loading="lazy">`
-          : `<div class="top-ten-person-fallback">${escapeHtml(initial)}</div>`;
+        let photoMarkup = `<div class="top-ten-person-fallback">${escapeHtml(initial)}</div>`;
+        if (member.avatar_url) {
+          const rawPhoto = String(member.avatar_url);
+          const photoUrl = /^https?:\/\//i.test(rawPhoto)
+            ? rawPhoto
+            : sb.storage.from("profile-photos").getPublicUrl(rawPhoto).data?.publicUrl;
+          if (photoUrl) photoMarkup = `<img class="top-ten-person-photo" src="${escapeHtml(photoUrl)}" alt="صورة ${escapeHtml(name)}" data-initial="${escapeHtml(initial)}" loading="lazy">`;
+        }
         return `<div class="top-ten-item" dir="rtl"><div class="top-ten-rank">${index + 1}</div>${photoMarkup}<div class="top-ten-person-info"><strong>${escapeHtml(name)}</strong><span class="top-ten-count">${count} مشاركة معتمدة</span></div></div>`;
-      });
-      list.innerHTML = topTenCards.join("");
+      }).join("");
+      // Keep the fallback handling out of the HTML attribute string to avoid malformed markup.
       list.querySelectorAll(".top-ten-person-photo").forEach(photo => {
         photo.addEventListener("error", () => {
           const fallback = document.createElement("div");
@@ -865,67 +591,18 @@ main{max-width:1120px;margin:12px auto 34px;padding:0 14px}
       });
     } catch (error) {
       console.error("Top 10 loading failed:", error);
-      if (!list.children.length) list.innerHTML = `<div class="top-ten-empty">تعذر تحميل الترتيب: ${escapeHtml(error.message || "خطأ غير معروف")}<br><small>تأكد من إنشاء دالة get_public_top_ten في Supabase.</small></div>`;
-    } finally {
-      topTenLoading = false;
+      list.innerHTML = `<div class="top-ten-empty">تعذر تحميل الترتيب: ${escapeHtml(error.message || "خطأ غير معروف")}<br><small>تأكد من إنشاء دالة get_public_top_ten في Supabase.</small></div>`;
     }
   }
-
-  async function callAccountFunction(payload) {
-    const { data, error } = await sb.functions.invoke("manage-user-account", { body: payload });
-    if (error) throw error;
-    if (!data?.success) throw new Error(data?.error || data?.message || "تعذر تنفيذ العملية");
-    return data;
-  }
-
-  async function editActivityRecord(activity, adminMode) {
-    const name = window.prompt("اسم المشاركة:", activity.activity_name || "");
-    if (name === null) return;
-    if (!name.trim()) { showAppMessage("اسم المشاركة مطلوب.", "error"); return; }
-    const category = window.prompt("نوع المشاركة: event أو military_visit أو field_visit أو workshop", activity.category || "event");
-    if (category === null) return;
-    if (!Object.prototype.hasOwnProperty.call(categoryNames, category.trim())) { showAppMessage("نوع المشاركة غير صحيح.", "error"); return; }
-    const date = window.prompt("تاريخ المشاركة بصيغة YYYY-MM-DD (اتركه فارغًا إذا لم يوجد):", activity.activity_date || "");
-    if (date === null) return;
-    if (date.trim() && !/^\d{4}-\d{2}-\d{2}$/.test(date.trim())) { showAppMessage("صيغة التاريخ غير صحيحة.", "error"); return; }
-    const payload = { action: adminMode ? "admin_update_activity" : "member_update_activity", activity_id: activity.id, activity_name: name.trim(), category: category.trim() };
-    if (date.trim()) payload.activity_date = date.trim();
-    else if (activity.activity_date) payload.activity_date = null;
-    await callAccountFunction(payload);
-  }
-
-  async function deleteActivityRecord(activityId, adminMode, activityName) {
-    const ok = window.confirm(`هل أنت متأكد من حذف المشاركة «${activityName || "بدون اسم"}» نهائيًا؟`);
-    if (!ok) return;
-    await callAccountFunction({ action: adminMode ? "admin_delete_activity" : "member_delete_activity", activity_id: activityId });
-  }
-
-  async function showAccountDetails(account) {
-    const modal = $("accountDetailsModal");
-    const content = $("accountDetailsContent");
-    modal.classList.remove("hidden");
-    $("accountDetailsTitle").textContent = `تفاصيل حساب: ${account.full_name || account.username || "العضو"}`;
-    content.innerHTML = '<p class="muted">جارٍ تحميل المشاركات...</p>';
-    modal.scrollIntoView({ behavior: "smooth", block: "start" });
-    const { data: activities, error } = await sb.from("activity_submissions").select("*").eq("user_id", account.id).order("created_at", { ascending: false });
-    if (error) { content.innerHTML = `<div class="notice error">تعذر تحميل المشاركات: ${escapeHtml(error.message)}</div>`; return; }
-    const rows = activities || [];
-    content.innerHTML = `<div class="member-summary"><div class="detail-cell"><small>الاسم</small><b>${escapeHtml(account.full_name || "—")}</b></div><div class="detail-cell"><small>اسم المستخدم</small><b>${escapeHtml(account.username || "—")}</b></div><div class="detail-cell"><small>الكلية</small><b>${escapeHtml(account.college || "—")}</b></div><div class="detail-cell"><small>الفرقة</small><b>${escapeHtml(account.academic_year || "—")}</b></div><div class="detail-cell"><small>إجمالي المشاركات</small><b>${rows.length}</b></div></div><h4>سجل المشاركات</h4>${rows.length ? rows.map(a => `<div class="detail-activity"><div><b>${escapeHtml(a.activity_name || "بدون اسم")}</b><div class="muted">${escapeHtml(categoryNames[a.category] || a.category || "—")} · ${escapeHtml(a.activity_date || "بدون تاريخ")} · ${escapeHtml(statusNames[a.approval_status] || a.approval_status || "—")}</div></div><div class="actions"><button type="button" class="secondary-action" data-detail-edit="${escapeHtml(a.id)}">تعديل</button><button type="button" class="danger-action" data-detail-delete="${escapeHtml(a.id)}" data-detail-name="${escapeHtml(a.activity_name || "المشاركة")}">حذف</button></div></div>`).join("") : '<p class="muted">لا توجد مشاركات مسجلة لهذا العضو.</p>'}`;
-    content.querySelectorAll("[data-detail-edit]").forEach(btn => btn.addEventListener("click", async () => { const a = rows.find(x => x.id === btn.dataset.detailEdit); if (!a) return; btn.disabled = true; try { await editActivityRecord(a, true); showAppMessage("تم تعديل المشاركة.", "success"); await showAccountDetails(account); await loadAdmin(); await loadTopTen(); } catch(e) { showAppMessage("تعذر التعديل: " + (e.message || "خطأ"), "error"); btn.disabled = false; } }));
-    content.querySelectorAll("[data-detail-delete]").forEach(btn => btn.addEventListener("click", async () => { btn.disabled = true; try { await deleteActivityRecord(btn.dataset.detailDelete, true, btn.dataset.detailName); showAppMessage("تم حذف المشاركة.", "success"); await showAccountDetails(account); await loadAdmin(); await loadTopTen(); } catch(e) { showAppMessage("تعذر الحذف: " + (e.message || "خطأ"), "error"); btn.disabled = false; } }));
-  }
-  $("closeAccountDetails").addEventListener("click", () => $("accountDetailsModal").classList.add("hidden"));
 
   async function loadApp() {
     const { data: { user }, error: authError } = await sb.auth.getUser();
     if (authError || !user) {
       authCard.classList.remove("hidden");
       appCard.classList.add("hidden");
-      $("publicHomeSections").classList.remove("hidden");
       return;
     }
     authCard.classList.add("hidden");
-    $("publicHomeSections").classList.add("hidden");
     appCard.classList.remove("hidden");
 
     const { data: profile, error } = await sb.from("profiles").select("*").eq("id", user.id).maybeSingle();
@@ -939,20 +616,14 @@ main{max-width:1120px;margin:12px auto 34px;padding:0 14px}
     }
 
     const fullName = profile.full_name || profile.username || user.email || "عضو الأسرة";
-    // The profile-photos bucket is PUBLIC. Prefer the current profiles.avatar_url;
-    // keep the old auth metadata path as a backward-compatible fallback.
-    let savedPhoto = profile.avatar_url || user.user_metadata?.avatar_url || user.user_metadata?.avatar_path || "";
-    let photoUrl = resolveProfilePhotoUrl(savedPhoto);
-    // One-time compatibility sync for members whose older upload was saved only
-    // in auth metadata (avatar_path) before profiles.avatar_url was wired up.
-    if (!profile.avatar_url && user.user_metadata?.avatar_path) {
-      const legacyPublicUrl = resolveProfilePhotoUrl(user.user_metadata.avatar_path);
-      if (legacyPublicUrl) {
-        const { error: legacySyncError } = await sb.from("profiles")
-          .update({ avatar_url: legacyPublicUrl }).eq("id", user.id);
-        if (!legacySyncError) { savedPhoto = legacyPublicUrl; photoUrl = legacyPublicUrl; }
-        else console.warn("Could not sync legacy profile photo into profiles.avatar_url:", legacySyncError.message);
-      }
+    // profile-photos is a PRIVATE bucket: always create a short-lived signed URL.
+    const savedPhotoPath = user.user_metadata?.avatar_path || profile.avatar_path || "";
+    let photoUrl = "";
+    if (savedPhotoPath) {
+      const { data: signedPhoto, error: signedPhotoError } = await sb.storage
+        .from("profile-photos").createSignedUrl(savedPhotoPath, 60 * 60);
+      if (!signedPhotoError) photoUrl = signedPhoto?.signedUrl || "";
+      else console.warn("Could not create signed profile photo URL:", signedPhotoError.message);
     }
     $("memberName").textContent = fullName;
     $("avatarLetter").textContent = fullName.trim().charAt(0);
@@ -992,10 +663,8 @@ main{max-width:1120px;margin:12px auto 34px;padding:0 14px}
       <div class="row">
         <span>${escapeHtml(a.activity_name)} <small class="muted">(${escapeHtml(categoryNames[a.category] || a.category)})</small>
         ${a.activity_date ? `<small class="muted"> · ${escapeHtml(a.activity_date)}</small>` : ""}</span>
-        <span class="actions"><span class="pill ${escapeHtml(a.approval_status)}">${escapeHtml(statusNames[a.approval_status] || a.approval_status)}</span><button type="button" class="secondary-action" data-own-edit="${escapeHtml(a.id)}">تعديل</button><button type="button" class="danger-action" data-own-delete="${escapeHtml(a.id)}" data-own-name="${escapeHtml(a.activity_name || "المشاركة")}">حذف</button></span>
+        <span class="pill ${escapeHtml(a.approval_status)}">${escapeHtml(statusNames[a.approval_status] || a.approval_status)}</span>
       </div>`).join("") : "لا توجد مشاركات بعد.";
-    $("myActivities").querySelectorAll("[data-own-edit]").forEach(btn => btn.addEventListener("click", async () => { const a = own.find(x => x.id === btn.dataset.ownEdit); if (!a) return; btn.disabled = true; try { await editActivityRecord(a, false); showAppMessage("تم تعديل المشاركة وإرسالها للمراجعة.", "success"); await loadApp(); } catch(e) { showAppMessage("تعذر التعديل: " + (e.message || "خطأ"), "error"); btn.disabled = false; } }));
-    $("myActivities").querySelectorAll("[data-own-delete]").forEach(btn => btn.addEventListener("click", async () => { btn.disabled = true; try { await deleteActivityRecord(btn.dataset.ownDelete, false, btn.dataset.ownName); showAppMessage("تم حذف مشاركتك.", "success"); await loadApp(); } catch(e) { showAppMessage("تعذر الحذف: " + (e.message || "خطأ"), "error"); btn.disabled = false; } }));
     if (isAdmin) await loadAdmin();
     await loadTopTen();
   }
@@ -1013,19 +682,15 @@ main{max-width:1120px;margin:12px auto 34px;padding:0 14px}
       const path = `${user.id}/profile.${ext}`;
       const { error: uploadError } = await sb.storage.from("profile-photos").upload(path, file, { upsert: true, contentType: file.type, cacheControl: "3600" });
       if (uploadError) throw uploadError;
-      // Store the public URL in profiles.avatar_url, which is the exact field
-      // returned by get_public_top_ten for this member.
-      const publicPhotoUrl = sb.storage.from("profile-photos").getPublicUrl(path).data?.publicUrl;
-      if (!publicPhotoUrl) throw new Error("تعذر إنشاء رابط الصورة العام.");
-      const { error: profileUpdateError } = await sb.from("profiles")
-        .update({ avatar_url: publicPhotoUrl }).eq("id", user.id);
-      if (profileUpdateError) throw profileUpdateError;
-      const { error: metadataError } = await sb.auth.updateUser({ data: { avatar_url: publicPhotoUrl, avatar_path: path } });
-      if (metadataError) throw metadataError;
-      $("profilePhoto").src = publicPhotoUrl; $("profilePhoto").hidden = false; $("avatarLetter").hidden = true;
+      // Save the storage path, not a public URL. The bucket is private.
+      const { error: updateError } = await sb.auth.updateUser({ data: { avatar_path: path } });
+      if (updateError) throw updateError;
+      const { data: signedPhoto, error: signedPhotoError } = await sb.storage
+        .from("profile-photos").createSignedUrl(path, 60 * 60);
+      if (signedPhotoError || !signedPhoto?.signedUrl) throw signedPhotoError || new Error("تعذر إنشاء رابط عرض الصورة.");
+      $("profilePhoto").src = signedPhoto.signedUrl; $("profilePhoto").hidden = false; $("avatarLetter").hidden = true;
       status.textContent = "تم تحديث صورتك الشخصية بنجاح";
-      showAppMessage("تم تحديث صورتك في ملفك الشخصي، وسيتم عرضها في أفضل 10 تلقائيًا.", "success");
-      await loadTopTen();
+      showAppMessage("تم رفع الصورة وحفظ مسارها، وأصبحت تُعرض برابط آمن.", "success");
     } catch (err) {
       status.textContent = "تعذر رفع الصورة";
       showAppMessage("تعذر رفع الصورة: " + (err.message || "تحقق من إعداد Storage وصلاحيات مجلد profile-photos"), "error");
@@ -1055,66 +720,7 @@ main{max-width:1120px;margin:12px auto 34px;padding:0 14px}
     }
   });
 
-  async function loadAdminAccounts() {
-    const host = $("accountsTable");
-    const count = $("accountsCount");
-    if (!host) return;
-    const { data: accounts, error } = await sb.from("profiles")
-      .select("id,username,full_name,college,academic_year,role,approval_status,created_at")
-      .order("created_at", { ascending: false });
-    if (error) {
-      host.innerHTML = `<div class="notice error">تعذر تحميل حسابات الأعضاء: ${escapeHtml(error.message)}</div>`;
-      if (count) count.textContent = "تعذر تحميل الحسابات";
-      return;
-    }
-    const rows = accounts || [];
-    if (count) count.textContent = `إجمالي الحسابات: ${rows.length}`;
-    const renderRows = (items) => items.length ? `<table class="accounts-table"><thead><tr><th>الاسم</th><th>اسم المستخدم</th><th>الكلية</th><th>السنة الدراسية</th><th>الدور</th><th>حالة الحساب</th><th>إجراءات</th></tr></thead><tbody>${items.map(a => {
-      const status = a.approval_status || "غير محدد";
-      const statusClass = status === "approved" ? "approved" : status === "pending" ? "pending" : status === "rejected" ? "rejected" : "";
-      const statusLabel = status === "approved" ? "معتمد" : status === "pending" ? "قيد المراجعة" : status === "rejected" ? "مرفوض" : status;
-      return `<tr><td><b>${escapeHtml(a.full_name || "—")}</b></td><td>${escapeHtml(a.username || "—")}</td><td>${escapeHtml(a.college || "—")}</td><td>${escapeHtml(a.academic_year || "—")}</td><td>${a.role === "admin" ? "مدير" : "عضو"}</td><td><span class="account-status ${statusClass}">${escapeHtml(statusLabel)}</span></td><td><div class="actions"><button type="button" data-account-details="${escapeHtml(a.id)}">تفاصيل الحساب</button>${a.role === "admin" ? "" : `<button type="button" data-account-delete="${escapeHtml(a.id)}">حذف الحساب</button>`}</div></td></tr>`;
-    }).join("")}</tbody></table>` : '<div class="muted" style="padding:16px">لا توجد حسابات مطابقة.</div>';
-    host.innerHTML = renderRows(rows);
-    host._accountsRows = rows;
-    if (!host.dataset.actionsBound) { host.dataset.actionsBound = "1"; host.addEventListener("click", async ev => { const btn=ev.target.closest("button"); if(!btn)return; const id=btn.dataset.accountDetails; if(id){const account=(host._accountsRows||[]).find(x=>x.id===id);if(account)await showAccountDetails(account);return;} const del=btn.dataset.accountDelete;if(del){if(!confirm("هل تريد حذف حساب العضو نهائيًا؟"))return;btn.disabled=true;try{await callAccountFunction({action:"admin_delete",user_id:del});showAppMessage("تم حذف الحساب.","success");await loadAdminAccounts();}catch(err){showAppMessage("تعذر حذف الحساب: "+(err.message||err),"error");btn.disabled=false;}} }); }
-
-    const search = $("accountsSearch");
-    if (search && !search.dataset.bound) {
-      search.dataset.bound = "1";
-      search.addEventListener("input", () => {
-        const q = search.value.trim().toLocaleLowerCase();
-        const filtered = rows.filter(a => [a.full_name,a.username,a.college,a.academic_year,a.role,a.approval_status].some(v => String(v || "").toLocaleLowerCase().includes(q)));
-        host.innerHTML = renderRows(filtered);
-        if (count) count.textContent = `المعروض: ${filtered.length} من ${rows.length}`;
-      });
-    }
-  }
-
-  const albumBucket = "family-event-photos";
-  const albumMessage = (message, type="") => { const el=$("albumAdminMessage"); el.textContent=message; el.className="notice"+(type?" "+type:""); el.classList.remove("hidden"); };
-  async function loadAdminAlbums(){
-    const host=$("adminAlbumsList"); if(!host)return;
-    const {data:albums,error}=await sb.from("event_albums").select("*").order("created_at",{ascending:false});
-    if(error){host.textContent="تعذر تحميل الألبومات: "+error.message;return;}
-    if(!albums?.length){host.innerHTML="<div class=\"muted\" style=\"padding:12px 0\">لا توجد ألبومات حتى الآن.</div>";return;}
-    host.innerHTML=albums.map(a=>`<div class="album-admin-row"><img src="${escapeHtml(a.cover_image||"")}" alt="" onerror="this.style.visibility='hidden'"><div class="album-admin-meta"><b>${escapeHtml(a.title)}</b><small>${escapeHtml(a.event_date||"بدون تاريخ")} · ${a.is_published?"منشور":"مخفي"}</small></div><div class="actions"><button type="button" data-album-edit="${a.id}">تعديل</button><button type="button" data-album-add="${a.id}">إضافة صور</button><button type="button" data-album-delete="${a.id}">حذف</button></div></div>`).join("");
-    host.querySelectorAll("[data-album-edit]").forEach(b=>b.onclick=()=>{const a=albums.find(x=>x.id===b.dataset.albumEdit);$("albumEditId").value=a.id;$("albumTitle").value=a.title;$("albumDate").value=a.event_date||"";$("albumDescription").value=a.description||"";$("albumSaveBtn").textContent="حفظ التعديلات وإضافة الصور";$("albumForm").scrollIntoView({behavior:"smooth"});});
-    host.querySelectorAll("[data-album-add]").forEach(b=>b.onclick=()=>{const a=albums.find(x=>x.id===b.dataset.albumAdd);$("albumEditId").value=a.id;$("albumTitle").value=a.title;$("albumDate").value=a.event_date||"";$("albumDescription").value=a.description||"";$("albumPhotos").click();});
-    host.querySelectorAll("[data-album-delete]").forEach(b=>b.onclick=async()=>{const a=albums.find(x=>x.id===b.dataset.albumDelete);if(!confirm(`حذف ألبوم «${a.title}» وكل صوره؟`))return;const {data:photos}=await sb.from("event_album_photos").select("image_url").eq("album_id",a.id);const paths=(photos||[]).map(x=>{try{return new URL(x.image_url).pathname.split(`/storage/v1/object/public/${albumBucket}/`)[1]}catch{return null}}).filter(Boolean);if(paths.length)await sb.storage.from(albumBucket).remove(paths);const {error}=await sb.from("event_albums").delete().eq("id",a.id);if(error)albumMessage("تعذر حذف الألبوم: "+error.message,"error");else albumMessage("تم حذف الألبوم وصوره.","success");await loadAdminAlbums();});
-  }
-  async function uploadAlbumPhotos(albumId, files){
-    let firstUrl=null;
-    for(const file of files){if(!/^image\/(jpeg|png|webp)$/.test(file.type))throw new Error("صيغة غير مدعومة: "+file.name);if(file.size>8*1024*1024)throw new Error("حجم الصورة أكبر من 8 ميجابايت: "+file.name);const ext=file.type.split("/")[1].replace("jpeg","jpg");const path=`${albumId}/${crypto.randomUUID()}.${ext}`;const {error:upErr}=await sb.storage.from(albumBucket).upload(path,file,{contentType:file.type,upsert:false});if(upErr)throw upErr;const {data}=sb.storage.from(albumBucket).getPublicUrl(path);const url=data.publicUrl;const {error:dbErr}=await sb.from("event_album_photos").insert({album_id:albumId,image_url:url});if(dbErr){await sb.storage.from(albumBucket).remove([path]);throw dbErr;}if(!firstUrl)firstUrl=url;}
-    return firstUrl;
-  }
-  $("albumForm").addEventListener("submit",async e=>{e.preventDefault();const btn=$("albumSaveBtn");setBusy(btn,true,"جارٍ الحفظ والرفع...");try{const id=$("albumEditId").value;const payload={title:$("albumTitle").value.trim(),description:$("albumDescription").value.trim()||null,event_date:$("albumDate").value||null};let albumId=id;if(id){const {error}=await sb.from("event_albums").update(payload).eq("id",id);if(error)throw error;}else{const {data,error}=await sb.from("event_albums").insert(payload).select("id").single();if(error)throw error;albumId=data.id;}const files=Array.from($("albumPhotos").files||[]);if(files.length){const first=await uploadAlbumPhotos(albumId,files);const {data:old}=await sb.from("event_albums").select("cover_image").eq("id",albumId).single();if(!old?.cover_image){const {error:coverError}=await sb.from("event_albums").update({cover_image:first}).eq("id",albumId);if(coverError)throw coverError;}}albumMessage("تم حفظ الألبوم ورفع الصور بنجاح.","success");$("albumForm").reset();$("albumEditId").value="";$("albumSaveBtn").textContent="حفظ الألبوم ورفع الصور";await loadAdminAlbums();}catch(err){albumMessage("تعذر إكمال العملية: "+(err.message||String(err)),"error");}finally{setBusy(btn,false,"حفظ الألبوم ورفع الصور");}});
-  $("albumCancelEdit").addEventListener("click",()=>{$("albumForm").reset();$("albumEditId").value="";$("albumSaveBtn").textContent="حفظ الألبوم ورفع الصور";});
-
-
   async function loadAdmin() {
-    await loadAdminAccounts();
-    await loadAdminAlbums();
     const [membersResult, activitiesResult] = await Promise.all([
       sb.from("profiles").select("id,username,full_name,college,academic_year,approval_status").eq("approval_status", "pending").order("created_at", { ascending: true }),
       sb.from("activity_submissions").select("*").eq("approval_status", "pending").order("created_at", { ascending: true })
@@ -1173,15 +779,10 @@ main{max-width:1120px;margin:12px auto 34px;padding:0 14px}
     } else if (event === "SIGNED_OUT") {
       appCard.classList.add("hidden");
       authCard.classList.remove("hidden");
-      $("publicHomeSections").classList.remove("hidden");
     }
   });
 
   loadTopTen();
-  // Rankings are calculated from approved activity rows; refresh periodically so
-  // a newly qualified member enters/exits the Top 10 without a manual reload.
-  setInterval(() => { if (!document.hidden) loadTopTen(); }, 30000);
-  document.addEventListener("visibilitychange", () => { if (!document.hidden) loadTopTen(); });
   sb.auth.getSession().then(async ({ data, error }) => {
     if (error) {
       showMessage("تعذر استعادة جلسة الدخول: " + error.message, "error");
@@ -1198,33 +799,5 @@ main{max-width:1120px;margin:12px auto 34px;padding:0 14px}
   });
 })();
 </script>
-
-<script>
-(() => {
-  const root = document.getElementById('publicHomeSections');
-  if (!root) return;
-  const committeeCopy = {
-    or: ['لجنة التنظيم', 'مسؤولة عن تنظيم الفعاليات وتجهيز التفاصيل وتنسيق حركة العمل بين فرق الأسرة.'],
-    media: ['لجنة الميديا', 'تتولى التصوير وصناعة المحتوى والمونتاج والتغطية الإعلامية لأنشطة الأسرة.'],
-    pr: ['لجنة العلاقات العامة', 'تهتم بالتواصل وبناء العلاقات وتمثيل الأسرة والتنسيق مع الجهات المختلفة.'],
-    hr: ['لجنة الموارد البشرية', 'تهتم باستقبال الأعضاء ومتابعة الفرق وتنمية التعاون والعمل الجماعي داخل الأسرة.']
-  };
-  root.querySelectorAll('[data-open-panel]').forEach(button => button.addEventListener('click', () => {
-    const panel = document.getElementById(button.dataset.openPanel);
-    if (!panel) return;
-    const opening = panel.classList.contains('hidden');
-    panel.classList.toggle('hidden', !opening);
-    if (opening) panel.scrollIntoView({behavior:'smooth',block:'nearest'});
-  }));
-  root.querySelectorAll('[data-committee]').forEach(button => button.addEventListener('click', () => {
-    const data = committeeCopy[button.dataset.committee];
-    const details = document.getElementById('committeeDetails');
-    if (!data || !details) return;
-    details.textContent = data[0] + ' — ' + data[1];
-    details.classList.remove('hidden');
-  }));
-})();
-</script>
-
 </body>
 </html>
